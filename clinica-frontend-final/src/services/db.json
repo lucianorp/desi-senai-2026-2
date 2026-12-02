@@ -1,0 +1,171 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "joao@email.com",
+      "password": "1234abcd"
+    },
+    {
+      "email": "luciano@gmail.com",
+      "password": "12345abc",
+      "id": "eZBqZci_A9s"
+    },
+    {
+      "email": "fsadfasdf@dfadfadf",
+      "password": "12345efg",
+      "id": "ILTJl2JBX5g"
+    },
+    {
+      "email": "fsadfafadf@fadfadfa",
+      "password": "123456ef",
+      "id": "k0X33zkiRZQ"
+    },
+    {
+      "email": "fasdfadf@gfagag",
+      "password": "1234asdf",
+      "id": "c_uVHDDxBhQ"
+    }
+  ],
+  "patients": [
+    {
+      "id": "1",
+      "fullName": "João",
+      "gender": "Masculino",
+      "birthdate": "11/12/1980",
+      "cpf": "958.521.251.65",
+      "rg": "1215111154",
+      "maritalStatus": "Solteiro",
+      "phone": "(48)9525-56232",
+      "email": "joao@email.com",
+      "birthplace": "joao pessoa",
+      "emergencyContact": "(48)9525-56232",
+      "allergies": "alergia A, alergia B",
+      "specialCare": "cuidados",
+      "healthInsurance": "convênio X",
+      "insuranceNumber": "15155115",
+      "insuranceValidity": "15/01/2025",
+      "address": {
+        "cep": "88052-562",
+        "city": "florianopolis",
+        "state": "SC",
+        "street": "rua x",
+        "number": "32",
+        "complement": "casa",
+        "neighborhood": "centro",
+        "reference": "perto de x"
+      }
+    },
+    {
+      "fullName": "Luciano Pereira",
+      "gender": "masculino",
+      "birthdate": "10/11/1952",
+      "cpf": "967.962.225-51",
+      "rg": "21321323",
+      "maritalStatus": "casado(a)",
+      "phone": "(48) 96226-2222",
+      "email": "luciano.pereira@penseavanti.com.br",
+      "birthplace": "goias",
+      "emergencyContact": "(48) 95595-9599",
+      "allergies": "dfasdf",
+      "specialCare": "dfadfadf",
+      "healthInsurance": "sdfadfaf",
+      "insuranceNumber": "124245",
+      "insuranceValidity": "2026-10-22",
+      "address": {
+        "cep": "88054-637",
+        "city": "Florianópolis",
+        "state": "SC",
+        "street": "Servidão Sul Brasil",
+        "number": "31",
+        "complement": "dfasdf",
+        "neighborhood": "Canasvieiras",
+        "reference": "dfasdf"
+      },
+      "id": "axQUMIkhWcQ"
+    },
+    {
+      "fullName": "Luciano rocha",
+      "gender": "masculino",
+      "birthdate": "11/10/1920",
+      "cpf": "595.959.959-55",
+      "rg": "11232121",
+      "maritalStatus": "solteiro(a)",
+      "phone": "(48) 44944-9498",
+      "email": "luciano.pereira@penseavanti.com.br",
+      "birthplace": "fasdfasdf",
+      "emergencyContact": "(49) 49849-4984",
+      "allergies": "fdafdfasdf",
+      "specialCare": "dfafsdfa",
+      "healthInsurance": "fdafdfa",
+      "insuranceNumber": "fdafdsaf",
+      "insuranceValidity": "2025-05-11",
+      "address": {
+        "cep": "88054-637",
+        "city": "Florianópolis",
+        "state": "SC",
+        "street": "Servidão Sul Brasil",
+        "number": "21",
+        "complement": "sdfadf",
+        "neighborhood": "Canasvieiras",
+        "reference": "fsadf"
+      },
+      "id": "tCNYPBsn_9A"
+    }
+  ],
+  "consults": [
+    {
+      "patientId": 2,
+      "reason": "Resfriado 2",
+      "date": "2023-07-27",
+      "time": "15:30",
+      "description": "fdfadsfasdf ",
+      "medication": "fdf asdf asfdasdf a",
+      "dosagePrecautions": "fdaf dfasd a",
+      "id": "2"
+    },
+    {
+      "patientId": "1",
+      "reason": "kfajkfja",
+      "date": "2026-11-03",
+      "time": "12:15",
+      "description": "dfafafa",
+      "medication": "fdsfadf",
+      "dosagePrecautions": "fsafsdfa",
+      "id": "q6KQGF5YDoo"
+    },
+    {
+      "patientId": "axQUMIkhWcQ",
+      "reason": "fdaf",
+      "date": "2026-11-18",
+      "time": "14:18",
+      "description": "fsdaf",
+      "medication": "fasdfa",
+      "dosagePrecautions": "dfasdf",
+      "id": "qmWIOxLuZEE"
+    }
+  ],
+  "exams": [
+    {
+      "name": "fdafdsaf",
+      "date": "2023-07-12",
+      "time": "15:20",
+      "type": "fasdfafd",
+      "laboratory": "fsdfadsfa",
+      "documentUrl": "fdasdfafd.com.br",
+      "results": "fdafdasdfad asd",
+      "id": "1"
+    },
+    {
+      "name": "fsfdafa",
+      "date": "2026-11-04",
+      "time": "14:19",
+      "type": "fsdfadf",
+      "laboratory": "sdfasdfa",
+      "documentUrl": "https://sdfasdfafa.com.br",
+      "results": "dfafdafaf dfasdfa fafdasdf ",
+      "patientId": "tCNYPBsn_9A",
+      "id": "AbOBiyRDejo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
